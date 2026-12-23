@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>通用用户权限系统 (RBAC) - 管理控制台</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/theme-studio.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 移动端侧栏遮罩 -->
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <!-- 左侧固定导航栏 (236px) -->
+    <aside id="sidebar" class="sidebar" aria-label="主导航">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="sidebar-brand-text">
+          <strong>RBAC 权限系统</strong>
+          <span>JavaEE MVC · JSP 2</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">工作空间</div>
+        <button type="button" class="nav-item active" data-view="overview">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="14" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+          </svg>
+          <span>系统概览</span>
+        </button>
+
+        <div class="nav-section-label">核心权限管理</div>
+        <button type="button" class="nav-item" data-view="users">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          <span>用户管理</span>
+        </button>
+
+        <button type="button" class="nav-item" data-view="roles">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span>角色管理</span>
+        </button>
+
+        <button type="button" class="nav-item" data-view="menus">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6"/>
+            <line x1="8" y1="12" x2="21" y2="12"/>
+            <line x1="8" y1="18" x2="21" y2="18"/>
+            <line x1="3" y1="6" x2="3.01" y2="6"/>
+            <line x1="3" y1="12" x2="3.01" y2="12"/>
+            <line x1="3" y1="18" x2="3.01" y2="18"/>
+          </svg>
+          <span>功能菜单管理</span>
+        </button>
+
+        <button type="button" class="nav-item" data-view="operations">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="21" x2="4" y2="14"/>
+            <line x1="4" y1="10" x2="4" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12" y2="3"/>
+            <line x1="20" y1="21" x2="20" y2="16"/>
+            <line x1="20" y1="12" x2="20" y2="3"/>
+            <line x1="1" y1="14" x2="7" y2="14"/>
+            <line x1="9" y1="8" x2="15" y2="8"/>
+            <line x1="17" y1="16" x2="23" y2="16"/>
+          </svg>
+          <span>操作管理</span>
+        </button>
+
+        <div class="nav-section-label">演示与智能辅助</div>
+        <button type="button" class="nav-item" data-view="workbench">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <path d="M9 15l2 2 4-4"/>
+          </svg>
+          <span>业务文档工作台</span>
+          <span class="nav-badge">演示</span>
+        </button>
+
+        <button type="button" class="nav-item" data-view="assistant">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            <circle cx="9" cy="10" r="1" fill="currentColor"/>
+            <circle cx="15" cy="10" r="1" fill="currentColor"/>
+          </svg>
+          <span>DeepSeek 智能助手</span>
+          <span class="nav-badge">AI</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-arch-box">
+          <strong>软件设计与体系结构</strong>
+          <div>三层架构 · 统一泛型 Result&lt;T&gt;</div>
+          <div style="margin-top:4px;color:#64748b">无外网依赖 · 全本地静态资源</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容区域 -->
+    <div class="main-area">
+      <!-- 顶部导航栏 -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="打开菜单">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <h1 id="pageTitle" class="topbar-title">系统概览</h1>
+            <div id="pageSubtitle" class="topbar-sub">通用用户权限系统 (RBAC) · 实时权限态监控与验收导航</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="user-badge" title="当前登录用户与所属角色">
+            <div id="topUserAvatar" class="user-avatar">U</div>
+            <div class="user-meta">
+              <span id="topUserName" class="user-name">加载中...</span>
+              <span id="topUserRoles" class="pill-list"></span>
+            </div>
+          </div>
+
+          <button type="button" id="topAssistantBtn" class="btn btn-outline-indigo btn-sm" title="打开 DeepSeek 智能助手">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span class="btn-label-hide">DeepSeek 助手</span>
+          </button>
+
+          <button type="button" id="topAiConfigBtn" class="btn btn-secondary btn-sm" title="配置作者信息与 DeepSeek API">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+            <span class="btn-label-hide">作者与 DeepSeek 配置</span>
+          </button>
+
+          <button type="button" id="topLogoutBtn" class="btn btn-outline-danger btn-sm" title="退出并切换账号">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+              <polyline points="16 17 21 12 16 7"/>
+              <line x1="21" y1="12" x2="9" y2="12"/>
+            </svg>
+            <span class="btn-label-hide">切换账号/退出</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 主视图内容区 -->
+      <main class="content-body">
+        <!-- ==================== 1. 系统概览 ==================== -->
+        <section id="view-overview" class="view-panel active">
+          <div class="welcome-hero">
+            <div>
+              <h2 id="heroGreeting">欢迎回来</h2>
+              <p>基于“修改后的 JSP 2 模型”构建的通用用户权限系统 (RBAC)。所有受控操作按钮始终可见，点击即实时向后端发起权限校验；无权请求将立即弹出红色拦截警示窗。</p>
+              <div id="heroMeta" class="welcome-meta"></div>
+            </div>
+            <div class="welcome-actions">
+              <button type="button" class="btn btn-primary" data-jump="workbench">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                进入业务文档演示
+              </button>
+              <button type="button" class="btn btn-hero-light" data-jump="assistant">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+                体验 DeepSeek 助手
+              </button>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-label">系统用户总数</div>
+                <div id="kpiUsers" class="kpi-value">—</div>
+                <div id="kpiUsersNote" class="kpi-note">来自 user_mgr 查询统计</div>
+              </div>
+              <div class="kpi-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-label">系统角色总数</div>
+                <div id="kpiRoles" class="kpi-value">—</div>
+                <div id="kpiRolesNote" class="kpi-note">RBAC 权限集合定义</div>
+              </div>
+              <div class="kpi-icon indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-label">功能菜单节点</div>
+                <div id="kpiMenus" class="kpi-value">—</div>
+                <div id="kpiMenusNote" class="kpi-note">多级目录与业务菜单</div>
+              </div>
+              <div class="kpi-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div>
+                <div class="kpi-label">当前拥有权限数</div>
+                <div id="kpiPerms" class="kpi-value">—</div>
+                <div id="kpiPermsNote" class="kpi-note">当前账号有效 menu:op 数</div>
+              </div>
+              <div class="kpi-icon green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">JavaEE MVC 请求流转架构</h3>
+                <div class="card-subtitle">严格遵循高内聚、低耦合分层设计与统一泛型契约</div>
+              </div>
+              <span class="pill pill-blue">JSP 2 演进架构</span>
+            </div>
+            <div class="card-body">
+              <div class="mvc-flow">
+                <div class="mvc-step">
+                  <span class="step-tag">表现层</span>
+                  <strong>HTML + Ajax</strong>
+                  <span>原生 ES6 Fetch / JSON</span>
+                </div>
+                <div class="mvc-arrow" aria-hidden="true">→</div>
+                <div class="mvc-step">
+                  <span class="step-tag">控制层</span>
+                  <strong>Filter / Servlet</strong>
+                  <span>登录鉴权与统一路由</span>
+                </div>
+                <div class="mvc-arrow" aria-hidden="true">→</div>
+                <div class="mvc-step">
+                  <span class="step-tag">业务层</span>
+                  <strong>Service</strong>
+                  <span>事务编排与 RBAC 校验</span>
+                </div>
+                <div class="mvc-arrow" aria-hidden="true">→</div>
+                <div class="mvc-step">
+                  <span class="step-tag">持久层</span>
+                  <strong>泛型 IDAO / Result&lt;T&gt;</strong>
+                  <span>通用 CRUD 与标准响应</span>
+                </div>
+                <div class="mvc-arrow" aria-hidden="true">→</div>
+                <div class="mvc-step">
+                  <span class="step-tag">存储层</span>
+                  <strong>SQLite / MySQL</strong>
+                  <span>可插拔 JDBC 关系库</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">验收核心 6 项一键跳转</h3>
+                <div class="card-subtitle">覆盖 RBAC 四大基础模块、文档按钮动态拦截演示与 DeepSeek AI 问答</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="quick-nav-grid">
+                <button type="button" class="quick-nav-item" data-jump="users">
+                  <span class="quick-num">1</span>
+                  <div>
+                    <strong>用户管理与角色分配</strong>
+                    <span>增删改查用户，新增支持勾选初始角色并动态赋予多角色。</span>
+                  </div>
+                </button>
+                <button type="button" class="quick-nav-item" data-jump="roles">
+                  <span class="quick-num">2</span>
+                  <div>
+                    <strong>角色管理与权限矩阵</strong>
+                    <span>维护角色定义，通过菜单-操作复选框矩阵批量授予权限。</span>
+                  </div>
+                </button>
+                <button type="button" class="quick-nav-item" data-jump="menus">
+                  <span class="quick-num">3</span>
+                  <div>
+                    <strong>功能菜单与操作绑定</strong>
+                    <span>树形层级展示父/子菜单，为菜单灵活绑定可用操作按钮。</span>
+                  </div>
+                </button>
+                <button type="button" class="quick-nav-item" data-jump="operations">
+                  <span class="quick-num">4</span>
+                  <div>
+                    <strong>原子操作管理</strong>
+                    <span>统一管理查询、新增、修改、删除、打开、新建、打印等操作。</span>
+                  </div>
+                </button>
+                <button type="button" class="quick-nav-item" data-jump="workbench">
+                  <span class="quick-num">5</span>
+                  <div>
+                    <strong>业务文档演示工作台</strong>
+                    <span>实时触发 doc_open / doc_create 按钮校验与审计日志记录。</span>
+                  </div>
+                </button>
+                <button type="button" class="quick-nav-item" data-jump="assistant">
+                  <span class="quick-num">6</span>
+                  <div>
+                    <strong>DeepSeek 智能助手</strong>
+                    <span>支持作者信息、系统功能与架构问答，在线 API/本地双模兜底。</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">当前登录用户已拥有的权限清单</h3>
+                <div class="card-subtitle">以下权限实时同步自 <span class="mono">GET /api/me</span>，分配角色/权限/操作后自动刷新</div>
+              </div>
+              <button type="button" id="refreshMeBtn" class="btn btn-secondary btn-sm">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                刷新权限态
+              </button>
+            </div>
+            <div class="card-body">
+              <div id="overviewPermList" class="perm-tags-wrap">
+                <span class="text-muted">正在加载权限清单...</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 2. 用户管理 ==================== -->
+        <section id="view-users" class="view-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">用户管理</h3>
+                <div class="card-subtitle">菜单编码：<span class="mono">user_mgr</span> · 所有按钮始终可见，点击即校验对应操作权限</div>
+              </div>
+              <span class="pill pill-blue">user_mgr</span>
+            </div>
+            <div class="card-body">
+              <div class="toolbar">
+                <div class="toolbar-left">
+                  <input id="userKeyword" type="text" class="search-input" placeholder="搜索用户名、邮箱或手机号..." />
+                  <button type="button" id="userSearchBtn" class="btn btn-primary btn-sm">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    查询
+                  </button>
+                  <button type="button" id="userResetBtn" class="btn btn-secondary btn-sm">重置</button>
+                </div>
+                <button type="button" id="userAddBtn" class="btn btn-success btn-sm">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                  新增用户
+                </button>
+              </div>
+              <div id="usersTableContainer"></div>
+              <div id="usersPagination" class="pagination-bar"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 3. 角色管理 ==================== -->
+        <section id="view-roles" class="view-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">角色管理</h3>
+                <div class="card-subtitle">菜单编码：<span class="mono">role_mgr</span> · 支持创建角色时直接勾选菜单-操作权限矩阵</div>
+              </div>
+              <span class="pill pill-indigo">role_mgr</span>
+            </div>
+            <div class="card-body">
+              <div class="toolbar">
+                <div class="toolbar-left">
+                  <input id="roleKeyword" type="text" class="search-input" placeholder="搜索角色名称、编码或描述..." />
+                  <button type="button" id="roleSearchBtn" class="btn btn-primary btn-sm">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    查询
+                  </button>
+                  <button type="button" id="roleResetBtn" class="btn btn-secondary btn-sm">重置</button>
+                </div>
+                <button type="button" id="roleAddBtn" class="btn btn-success btn-sm">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                  新增角色
+                </button>
+              </div>
+              <div id="rolesTableContainer"></div>
+              <div id="rolesPagination" class="pagination-bar"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 4. 功能菜单管理 ==================== -->
+        <section id="view-menus" class="view-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">功能菜单管理</h3>
+                <div class="card-subtitle">菜单编码：<span class="mono">menu_mgr</span> · 缩进层级展示父/子菜单，支持为菜单绑定可用操作按钮</div>
+              </div>
+              <span class="pill pill-cyan">menu_mgr</span>
+            </div>
+            <div class="card-body">
+              <div class="toolbar">
+                <div class="toolbar-left">
+                  <input id="menuKeyword" type="text" class="search-input" placeholder="搜索菜单名称或编码..." />
+                  <button type="button" id="menuSearchBtn" class="btn btn-primary btn-sm">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    查询
+                  </button>
+                  <button type="button" id="menuResetBtn" class="btn btn-secondary btn-sm">重置</button>
+                </div>
+                <button type="button" id="menuAddBtn" class="btn btn-success btn-sm">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                  新增菜单
+                </button>
+              </div>
+              <div id="menusTableContainer"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 5. 操作管理 ==================== -->
+        <section id="view-operations" class="view-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">操作管理</h3>
+                <div class="card-subtitle">菜单编码：<span class="mono">op_mgr</span> · 维护系统内所有原子操作（按钮）定义</div>
+              </div>
+              <span class="pill pill-amber">op_mgr</span>
+            </div>
+            <div class="card-body">
+              <div class="toolbar">
+                <div class="toolbar-left">
+                  <input id="opKeyword" type="text" class="search-input" placeholder="搜索操作名称或编码..." />
+                  <button type="button" id="opSearchBtn" class="btn btn-primary btn-sm">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    查询
+                  </button>
+                  <button type="button" id="opResetBtn" class="btn btn-secondary btn-sm">重置</button>
+                </div>
+                <button type="button" id="opAddBtn" class="btn btn-success btn-sm">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                  新增操作
+                </button>
+              </div>
+              <div id="opsTableContainer"></div>
+              <div id="opsPagination" class="pagination-bar"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 6. 业务文档演示工作台 ==================== -->
+        <section id="view-workbench" class="view-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">业务文档权限校验演示目标</h3>
+                <div class="card-subtitle">对应课程要求“打开/新建菜单 + 查询/打印按钮”，点击下方任一按钮均真实请求 <span class="mono">POST /api/permission/demo-exec</span></div>
+              </div>
+              <div id="workbenchUserHint" class="pill-list"></div>
+            </div>
+            <div class="card-body">
+              <div class="workbench-target-bar">
+                <label class="form-label" for="docTargetInput" style="margin:0;white-space:nowrap">目标文档名称：</label>
+                <input id="docTargetInput" type="text" class="form-control" value="2026年课程实验架构说明书.docx" placeholder="请输入要操作的文档名称" />
+                <span class="text-muted" style="font-size:12.5px">提示：可切换到普通用户 (<span class="mono">zhangsan</span>) 对比允许与拦截效果</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="workbench-grid">
+            <!-- 菜单 1：doc_open -->
+            <div class="doc-demo-card">
+              <div class="doc-demo-head">
+                <div class="doc-demo-icon" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="16" y1="13" x2="8" y2="13"/>
+                    <line x1="16" y1="17" x2="8" y2="17"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>菜单 1：文档打开与查询 <span class="pill pill-blue mono">doc_open</span></h3>
+                  <p>演示普通用户可打开与查询，但默认未授权打印（可由管理员动态放权）</p>
+                </div>
+              </div>
+              <div class="doc-demo-body">
+                <div class="doc-btn-group">
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_open" data-demo-op="open" data-demo-label="打开">
+                    <svg class="icon icon-sm text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    打开 <span class="op-code-hint">open</span>
+                  </button>
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_open" data-demo-op="query" data-demo-label="查询">
+                    <svg class="icon icon-sm text-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    查询 <span class="op-code-hint">query</span>
+                  </button>
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_open" data-demo-op="print" data-demo-label="打印">
+                    <svg class="icon icon-sm text-warning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 6 2 18 2 18 9"/>
+                      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                      <rect x="6" y="14" width="12" height="8"/>
+                    </svg>
+                    打印 <span class="op-code-hint">print</span>
+                  </button>
+                </div>
+                <div class="form-hint">受控权限码：<span class="mono">doc_open:open</span>、<span class="mono">doc_open:query</span>、<span class="mono">doc_open:print</span></div>
+              </div>
+            </div>
+
+            <!-- 菜单 2：doc_create -->
+            <div class="doc-demo-card">
+              <div class="doc-demo-head create-head">
+                <div class="doc-demo-icon" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="12" y1="18" x2="12" y2="12"/>
+                    <line x1="9" y1="15" x2="15" y2="15"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>菜单 2：文档新建与打印 <span class="pill pill-cyan mono">doc_create</span></h3>
+                  <p>演示高权限文档变更按钮，未获授角色点击将立即弹出“无此权限”红色警示窗</p>
+                </div>
+              </div>
+              <div class="doc-demo-body">
+                <div class="doc-btn-group">
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_create" data-demo-op="create" data-demo-label="新建">
+                    <svg class="icon icon-sm text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    新建 <span class="op-code-hint">create</span>
+                  </button>
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_create" data-demo-op="edit" data-demo-label="修改">
+                    <svg class="icon icon-sm text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                      <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                    </svg>
+                    修改 <span class="op-code-hint">edit</span>
+                  </button>
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_create" data-demo-op="delete" data-demo-label="删除">
+                    <svg class="icon icon-sm text-danger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="3 6 5 6 21 6"/>
+                      <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+                      <path d="M10 11v6M14 11v6"/>
+                    </svg>
+                    删除 <span class="op-code-hint">delete</span>
+                  </button>
+                  <button type="button" class="doc-action-btn" data-demo-menu="doc_create" data-demo-op="print" data-demo-label="打印">
+                    <svg class="icon icon-sm text-warning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="6 9 6 2 18 2 18 9"/>
+                      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                      <rect x="6" y="14" width="12" height="8"/>
+                    </svg>
+                    打印 <span class="op-code-hint">print</span>
+                  </button>
+                </div>
+                <div class="form-hint">受控权限码：<span class="mono">doc_create:create</span>、<span class="mono">doc_create:edit</span>、<span class="mono">doc_create:delete</span>、<span class="mono">doc_create:print</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">实时操作审计日志面板</h3>
+                <div class="card-subtitle">记录每次演示按钮调用的允许/拦截时间、操作人、菜单:操作与后端返回结果</div>
+              </div>
+              <div class="audit-stats">
+                <span id="auditAllowCount" class="pill pill-green">允许 0</span>
+                <span id="auditDenyCount" class="pill pill-red">拦截 0</span>
+                <button type="button" id="clearAuditBtn" class="btn btn-secondary btn-xs">清空日志</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div id="auditLogList" class="audit-log-list">
+                <div class="state-box" style="padding:28px 16px">
+                  <h4>暂无审计记录</h4>
+                  <p>点击上方任意业务文档按钮即可实时触发后端权限校验并在此生成审计日志。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 7. DeepSeek 智能助手 ==================== -->
+        <section id="view-assistant" class="view-panel">
+          <div class="chat-shell">
+            <div class="chat-header">
+              <div class="chat-header-info">
+                <div class="chat-ai-avatar" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2a4 4 0 0 1 4 4v2h2a3 3 0 0 1 3 3v5a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4v-5a3 3 0 0 1 3-3h2V6a4 4 0 0 1 4-4z"/>
+                    <circle cx="9" cy="13" r="1.2" fill="currentColor"/>
+                    <circle cx="15" cy="13" r="1.2" fill="currentColor"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>DeepSeek 智能助手</h3>
+                  <div class="chat-header-meta">
+                    <span id="aiModeBadge" class="pill pill-slate">正在检测模式...</span>
+                    <span id="aiModelBadge" class="pill pill-blue mono">deepseek-chat</span>
+                    <span id="aiAuthorHint" class="text-muted" style="font-size:12px"></span>
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button type="button" id="chatOpenConfigBtn" class="btn btn-secondary btn-sm">配置作者与 API</button>
+                <button type="button" id="chatClearBtn" class="btn btn-ghost btn-sm">清空对话</button>
+              </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages"></div>
+
+            <div class="quick-prompts">
+              <span class="quick-prompts-label">快捷提问：</span>
+              <button type="button" class="prompt-chip" data-prompt="作者名字是什么？">作者名字是什么？</button>
+              <button type="button" class="prompt-chip" data-prompt="系统有哪些功能？">系统有哪些功能？</button>
+              <button type="button" class="prompt-chip" data-prompt="介绍本系统的软件体系结构">介绍本系统的软件体系结构</button>
+            </div>
+
+            <div class="chat-composer">
+              <textarea id="chatInput" class="chat-input" rows="1" placeholder="请输入问题，例如：作者名字是什么？或介绍本系统的软件体系结构（Enter 发送，Shift+Enter 换行）"></textarea>
+              <button type="button" id="chatSendBtn" class="btn btn-primary" style="height:44px;padding:0 20px">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+                发送
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 动态模态框与通知挂载节点 -->
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-container"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

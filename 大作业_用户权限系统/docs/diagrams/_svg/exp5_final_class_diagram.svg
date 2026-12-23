@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="1264" viewBox="0 0 1860 1264">
+<defs><linearGradient id="hdr-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#2563eb"/></linearGradient><filter id="shadow-sm" x="-8%" y="-8%" width="118%" height="122%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0f172a" flood-opacity="0.09"/></filter><filter id="shadow-md" x="-8%" y="-8%" width="120%" height="124%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.12"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#334155"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1e3a8a"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#2563eb"/></marker><marker id="arrow-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0284c7"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#059669"/></marker><marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#d97706"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#dc2626"/></marker><marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#6d28d9"/></marker><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#64748b"/></marker><marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#d97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="tri-navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.4"/></marker><marker id="tri-blue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/></marker><marker id="tri-slate" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#334155" stroke-width="1.4"/></marker><marker id="tri-green" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#059669" stroke-width="1.4"/></marker><marker id="tri-purple" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#6d28d9" stroke-width="1.4"/></marker><marker id="d-open-navy" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.3"/></marker><marker id="d-fill-navy" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.2"/></marker><marker id="d-open-blue" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/></marker></defs>
+<rect x="0" y="0" width="1860" height="1264" fill="#ffffff"/>
+<rect x="8" y="8" width="1844" height="1248" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="8" y="8" width="1844" height="64" rx="10" fill="url(#hdr-grad)"/>
+<rect x="8" y="52" width="1844" height="20" fill="url(#hdr-grad)"/>
+<text x="28" y="37" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#ffffff">实验五：完善后的系统最终类图 (Final Layered Class Diagram)</text>
+<text x="28" y="59" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" fill="#dbeafe">严格映射 src/com/ecust/rights/ 全部 39 个 Java 源码文件：入口(1) · Filter(2) · Controller(7) · Service(7) · DAO(接口+抽象基类+7实现) · Model(基类+7实体) · Utility(5)</text>
+<rect x="1649.2" y="25" width="182.8" height="28" rx="14" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+<text x="1740.6" y="43.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">UML 2.0 · 39 Classes</text>
+<rect x="28.0" y="92.0" width="1804.0" height="118.0" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="92.0" width="148.0" height="24.0" rx="4" fill="#0284c7" stroke="#0284c7" stroke-width="1.0"/>
+<text x="102.0" y="108.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">filter / 入口层</text>
+<rect x="58.0" y="124.0" width="242.0" height="87.0" rx="5" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="58.0" y="124.0" width="242.0" height="38.0" rx="5" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.0"/>
+<rect x="58.0" y="154.0" width="242.0" height="8" fill="#1e3a8a"/>
+<text x="179.0" y="138.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.4" font-weight="400" fill="#dbeafe" font-style="italic">«bootstrap»</text>
+<text x="179.0" y="154.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.200000000000001" font-weight="700" fill="#ffffff">MainApplication</text>
+<text x="67.0" y="176.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.5" font-weight="400" fill="#0f172a">- DEFAULT_PORT = 8088</text>
+<line x1="58.0" y1="186.5" x2="300.0" y2="186.5" stroke="#1e3a8a" stroke-opacity="0.45" stroke-width="1"/>
+<text x="67.0" y="200.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.5" font-weight="400" fill="#334155">+ main(args : String[])</text>
+<rect x="530.0" y="124.0" width="300.0" height="74.5" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="530.0" y="124.0" width="300.0" height="38.0" rx="5" fill="#0284c7" stroke="#0284c7" stroke-width="1.0"/>
+<rect x="530.0" y="154.0" width="300.0" height="8" fill="#0284c7"/>
+<text x="680.0" y="138.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.4" font-weight="400" fill="#dbeafe" font-style="italic">«implements Filter»</text>
+<text x="680.0" y="154.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.200000000000001" font-weight="700" fill="#ffffff">EncodingAndCorsFilter</text>
+<line x1="530.0" y1="174.0" x2="830.0" y2="174.0" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
+<text x="539.0" y="188.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.5" font-weight="400" fill="#334155">+ doFilter(req, resp, chain)</text>
+<rect x="920.0" y="124.0" width="300.0" height="74.5" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="920.0" y="124.0" width="300.0" height="38.0" rx="5" fill="#0284c7" stroke="#0284c7" stroke-width="1.0"/>
+<rect x="920.0" y="154.0" width="300.0" height="8" fill="#0284c7"/>
+<text x="1070.0" y="138.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.4" font-weight="400" fill="#dbeafe" font-style="italic">«implements Filter»</text>
+<text x="1070.0" y="154.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.200000000000001" font-weight="700" fill="#ffffff">AuthSessionFilter</text>
+<line x1="920.0" y1="174.0" x2="1220.0" y2="174.0" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
+<text x="929.0" y="188.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.5" font-weight="400" fill="#334155">+ doFilter(req, resp, chain)</text>
+<rect x="1380.0" y="124.0" width="210.0" height="74.5" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1380.0" y="124.0" width="210.0" height="38.0" rx="5" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<rect x="1380.0" y="154.0" width="210.0" height="8" fill="#334155"/>
+<text x="1485.0" y="138.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.4" font-weight="400" fill="#dbeafe" font-style="italic">«interface · Servlet API»</text>
+<text x="1485.0" y="154.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.200000000000001" font-weight="700" fill="#ffffff">Filter</text>
+<line x1="1380.0" y1="174.0" x2="1590.0" y2="174.0" stroke="#334155" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1389.0" y="188.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.5" font-weight="400" fill="#334155">+ doFilter(...)</text>
+<path d="M 830.0 148.0 L 920.0 148.0" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#arrow-sky)"/>
+<rect x="848.4" y="130.0" width="53.2" height="16.0" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="875.0" y="141.1" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9" font-weight="600" fill="#0284c7">链式放行</text>
+<path d="M 1220.0 155.0 L 1380.0 155.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3" marker-end="url(#tri-slate)"/>
+<rect x="1264.4" y="135.0" width="71.1" height="16.0" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="1300.0" y="146.1" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9" font-weight="600" fill="#334155">implements</text>
+<path d="M 680.0 124.0 L 680.0 108.0 L 1485.0 108.0 L 1485.0 124.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3" marker-end="url(#tri-slate)"/>
+<path d="M 300.0 158.0 L 530.0 158.0" fill="none" stroke="#1e3a8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<rect x="348.4" y="139.0" width="133.2" height="16.0" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="415.0" y="150.1" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9" font-weight="600" fill="#1e3a8a">注册 Filter &amp; Servlet</text>
+<rect x="28.0" y="228.0" width="1804.0" height="150.0" rx="8" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="228.0" width="200.4" height="24.0" rx="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<text x="128.2" y="244.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">controller 层 (7 Servlet)</text>
+<rect x="48.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="48.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="48.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="169.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/login|logout|me»</text>
+<text x="169.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">LoginServlet</text>
+<line x1="48.0" y1="318.0" x2="290.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="57.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="302.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="302.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="302.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="423.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/users/*»</text>
+<text x="423.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">UserServlet</text>
+<line x1="302.0" y1="318.0" x2="544.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="311.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="556.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="556.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="556.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="677.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/roles/*»</text>
+<text x="677.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">RoleServlet</text>
+<line x1="556.0" y1="318.0" x2="798.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="565.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="810.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="810.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="810.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="931.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/menus/*»</text>
+<text x="931.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">MenuServlet</text>
+<line x1="810.0" y1="318.0" x2="1052.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="819.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="1064.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1064.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="1064.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="1185.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/operations/*»</text>
+<text x="1185.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">OperationServlet</text>
+<line x1="1064.0" y1="318.0" x2="1306.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1073.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="1318.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1318.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="1318.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="1439.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/permission/*»</text>
+<text x="1439.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">PermissionServlet</text>
+<line x1="1318.0" y1="318.0" x2="1560.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1327.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<rect x="1572.0" y="268.0" width="242.0" height="74.0" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1572.0" y="268.0" width="242.0" height="38.0" rx="5" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.0"/>
+<rect x="1572.0" y="298.0" width="242.0" height="8" fill="#6d28d9"/>
+<text x="1693.0" y="282.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«HttpServlet · /api/ai/*»</text>
+<text x="1693.0" y="298.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">AiAssistantServlet</text>
+<line x1="1572.0" y1="318.0" x2="1814.0" y2="318.0" stroke="#6d28d9" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1581.0" y="332.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ doGet() / doPost()</text>
+<text x="1715.0" y="248.0" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.8" font-weight="600" fill="#6d28d9">注：全部继承 javax.servlet.http.HttpServlet</text>
+<rect x="28.0" y="398.0" width="1804.0" height="166.0" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="398.0" width="179.5" height="24.0" rx="4" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<text x="117.7" y="414.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">service 层 (7 Service)</text>
+<rect x="48.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="48.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="48.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="169.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="169.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">LoginService</text>
+<line x1="48.0" y1="484.0" x2="290.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="57.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ login(u, p)</text>
+<text x="57.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ getCurrentUserProfile()</text>
+<text x="57.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ buildUserProfile()</text>
+<rect x="302.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="302.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="302.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="423.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="423.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">UserService</text>
+<line x1="302.0" y1="484.0" x2="544.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="311.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ findByPage()</text>
+<text x="311.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ addUser() / updateUser()</text>
+<text x="311.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ assignRoles()</text>
+<rect x="556.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="556.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="556.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="677.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="677.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">RoleService</text>
+<line x1="556.0" y1="484.0" x2="798.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="565.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ findByPage()</text>
+<text x="565.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ addRole() / deleteRole()</text>
+<text x="565.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ assignPermissions()</text>
+<rect x="810.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="810.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="810.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="931.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="931.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">MenuService</text>
+<line x1="810.0" y1="484.0" x2="1052.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="819.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ findAllWithOperations()</text>
+<text x="819.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ add/update/deleteMenu()</text>
+<text x="819.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ assignOperations()</text>
+<rect x="1064.0" y="434.0" width="242.0" height="89.0" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1064.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="1064.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="1185.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="1185.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">OperationService</text>
+<line x1="1064.0" y1="484.0" x2="1306.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1073.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ findByPage()</text>
+<text x="1073.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ add/update/deleteOp()</text>
+<rect x="1318.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1318.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="1318.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="1439.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="1439.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">PermissionService</text>
+<line x1="1318.0" y1="484.0" x2="1560.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1327.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ checkPermission()</text>
+<text x="1327.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ getMatrix()</text>
+<text x="1327.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ demoExec()</text>
+<rect x="1572.0" y="434.0" width="242.0" height="103.5" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1572.0" y="434.0" width="242.0" height="38.0" rx="5" fill="#2563eb" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="1572.0" y="464.0" width="242.0" height="8" fill="#2563eb"/>
+<text x="1693.0" y="448.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«service»</text>
+<text x="1693.0" y="464.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">DeepSeekService</text>
+<line x1="1572.0" y1="484.0" x2="1814.0" y2="484.0" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1581.0" y="498.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ ask(question)</text>
+<text x="1581.0" y="512.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ getPublicConfig()</text>
+<text x="1581.0" y="527.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ saveConfig()</text>
+<path d="M 169.0 338.0 L 169.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 423.0 338.0 L 423.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 677.0 338.0 L 677.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 931.0 338.0 L 931.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 1185.0 338.0 L 1185.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 1439.0 338.0 L 1439.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<path d="M 1693.0 338.0 L 1693.0 434.0" fill="none" stroke="#6d28d9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-purple)"/>
+<rect x="28.0" y="584.0" width="1804.0" height="268.0" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="584.0" width="266.0" height="24.0" rx="4" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<text x="161.0" y="600.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">dao 层 (泛型接口 + 抽象基类 + 7 实现)</text>
+<rect x="500.0" y="608.0" width="340.0" height="102.0" rx="5" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="500.0" y="608.0" width="340.0" height="38.0" rx="5" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.0"/>
+<rect x="500.0" y="638.0" width="340.0" height="8" fill="#1e3a8a"/>
+<text x="670.0" y="622.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«interface»</text>
+<text x="670.0" y="638.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">IDAO&lt;T, TID&gt;</text>
+<line x1="500.0" y1="658.0" x2="840.0" y2="658.0" stroke="#1e3a8a" stroke-opacity="0.45" stroke-width="1"/>
+<text x="509.0" y="672.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ save(e:T) : Result&lt;T&gt;   + update(e:T) : Result&lt;Boolean&gt;</text>
+<text x="509.0" y="686.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ deleteById(id:TID)      + findById(id:TID)</text>
+<text x="509.0" y="700.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findAll() : Result&lt;List&lt;T&gt;&gt;  + findByPage(...)</text>
+<rect x="960.0" y="608.0" width="380.0" height="102.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="960.0" y="608.0" width="380.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="960.0" y="638.0" width="380.0" height="8" fill="#0d9488"/>
+<text x="1150.0" y="622.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«abstract class»</text>
+<text x="1150.0" y="638.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">BaseDAO&lt;T, TID&gt;</text>
+<line x1="960.0" y1="658.0" x2="1340.0" y2="658.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="969.0" y="672.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155"># getConnection() / closeQuietly() / rollbackQuietly()</text>
+<text x="969.0" y="686.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155"># queryList() / queryOne() / queryInt()</text>
+<text x="969.0" y="700.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155"># executeInsertReturnId() / executeDelete()</text>
+<path d="M 960.0 658.0 L 840.0 658.0" fill="none" stroke="#1e3a8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3" marker-end="url(#tri-navy)"/>
+<rect x="863.8" y="637.9" width="72.5" height="16.2" rx="4" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="900.0" y="649.1" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="600" fill="#1e3a8a">implements</text>
+<rect x="48.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="48.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="48.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="169.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;User,Int&gt;»</text>
+<text x="169.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">UserDAO</text>
+<line x1="48.0" y1="800.0" x2="290.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="57.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByUsername()</text>
+<text x="57.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByPage()</text>
+<rect x="302.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="302.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="302.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="423.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;Role,Int&gt;»</text>
+<text x="423.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">RoleDAO</text>
+<line x1="302.0" y1="800.0" x2="544.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="311.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByName/Code()</text>
+<text x="311.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByPage()</text>
+<rect x="556.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="556.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="556.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="677.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;Menu,Int&gt;»</text>
+<text x="677.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">MenuDAO</text>
+<line x1="556.0" y1="800.0" x2="798.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="565.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findAllWithOps()</text>
+<text x="565.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByCode()</text>
+<rect x="810.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="810.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="810.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="931.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;Op,Int&gt;»</text>
+<text x="931.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">OperationDAO</text>
+<line x1="810.0" y1="800.0" x2="1052.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="819.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByCode()</text>
+<text x="819.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findByPage()</text>
+<rect x="1064.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1064.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="1064.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="1185.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;UR,Int&gt;»</text>
+<text x="1185.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">UserRoleDAO</text>
+<line x1="1064.0" y1="800.0" x2="1306.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1073.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findRolesByUserId()</text>
+<text x="1073.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ replaceUserRoles()</text>
+<rect x="1318.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1318.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="1318.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="1439.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;MO,Int&gt;»</text>
+<text x="1439.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">MenuOperationDAO</text>
+<line x1="1318.0" y1="800.0" x2="1560.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1327.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ findAllMatrix()</text>
+<text x="1327.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ replaceMenuOps()</text>
+<rect x="1572.0" y="750.0" width="242.0" height="88.0" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1572.0" y="750.0" width="242.0" height="38.0" rx="5" fill="#0d9488" stroke="#0d9488" stroke-width="1.0"/>
+<rect x="1572.0" y="780.0" width="242.0" height="8" fill="#0d9488"/>
+<text x="1693.0" y="764.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.799999999999999" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseDAO&lt;RP,Int&gt;»</text>
+<text x="1693.0" y="780.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">RolePermissionDAO</text>
+<line x1="1572.0" y1="800.0" x2="1814.0" y2="800.0" stroke="#0d9488" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1581.0" y="814.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ hasPermission()</text>
+<text x="1581.0" y="828.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.899999999999999" font-weight="400" fill="#334155">+ replaceRolePerms()</text>
+<path d="M 169.0 750.0 L 169.0 730.0 L 1693.0 730.0 L 1693.0 750.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 423.0 750.0 L 423.0 730.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 677.0 750.0 L 677.0 730.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 931.0 750.0 L 931.0 730.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1185.0 750.0 L 1185.0 730.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1439.0 750.0 L 1439.0 730.0" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1150.0 730.0 L 1150.0 710.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tri-slate)"/>
+<path d="M 169.0 538.0 L 169.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<path d="M 423.0 538.0 L 423.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<path d="M 677.0 538.0 L 677.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<path d="M 931.0 538.0 L 931.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<path d="M 1185.0 538.0 L 1185.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<path d="M 1439.0 538.0 L 1439.0 584.0" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" marker-end="url(#open-blue)"/>
+<text x="1705.0" y="650.0" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="600" fill="#d97706">DeepSeekService → ConfigUtil</text>
+<rect x="28.0" y="870.0" width="1804.0" height="194.0" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="870.0" width="186.2" height="24.0" rx="4" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<text x="121.1" y="886.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">model 层 (基类 + 7 实体)</text>
+<rect x="740.0" y="888.0" width="380.0" height="62.0" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="740.0" y="888.0" width="380.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="740.0" y="918.0" width="380.0" height="8" fill="#059669"/>
+<text x="930.0" y="902.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.0" font-weight="400" fill="#dbeafe" font-style="italic">«superclass»</text>
+<text x="930.0" y="918.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.8" font-weight="700" fill="#ffffff">BaseEntity</text>
+<text x="749.0" y="940.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.1" font-weight="400" fill="#0f172a"># id : Integer    # createTime : String    # remark : String</text>
+<rect x="48.0" y="974.0" width="242.0" height="88.5" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="48.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="48.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="169.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="169.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">User</text>
+<text x="57.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">username, password</text>
+<text x="57.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">email, phone, status</text>
+<text x="57.0" y="1053.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">roleIds, roleNames</text>
+<rect x="302.0" y="974.0" width="242.0" height="88.5" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="302.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="302.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="423.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="423.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">Role</text>
+<text x="311.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">name, code</text>
+<text x="311.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">description</text>
+<text x="311.0" y="1053.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">menuOperationIds</text>
+<rect x="556.0" y="974.0" width="242.0" height="88.5" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="556.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="556.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="677.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="677.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">Menu</text>
+<text x="565.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">name, code, parentId</text>
+<text x="565.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">path, icon, sortOrder</text>
+<text x="565.0" y="1053.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">operations, opIds</text>
+<rect x="810.0" y="974.0" width="242.0" height="75.0" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="810.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="810.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="931.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="931.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">Operation</text>
+<text x="819.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">name, code</text>
+<text x="819.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">description</text>
+<rect x="1064.0" y="974.0" width="242.0" height="75.0" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1064.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="1064.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="1185.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="1185.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">UserRole</text>
+<text x="1073.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">userId : Integer</text>
+<text x="1073.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">roleId : Integer</text>
+<rect x="1318.0" y="974.0" width="242.0" height="75.0" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1318.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="1318.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="1439.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="1439.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">MenuOperation</text>
+<text x="1327.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">menuId : Integer</text>
+<text x="1327.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">operationId : Integer</text>
+<rect x="1572.0" y="974.0" width="242.0" height="75.0" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1572.0" y="974.0" width="242.0" height="38.0" rx="5" fill="#059669" stroke="#059669" stroke-width="1.0"/>
+<rect x="1572.0" y="1004.0" width="242.0" height="8" fill="#059669"/>
+<text x="1693.0" y="988.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="7.9" font-weight="400" fill="#dbeafe" font-style="italic">«extends BaseEntity»</text>
+<text x="1693.0" y="1004.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.700000000000001" font-weight="700" fill="#ffffff">RolePermission</text>
+<text x="1581.0" y="1026.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">roleId : Integer</text>
+<text x="1581.0" y="1039.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#0f172a">menuOperationId</text>
+<path d="M 169.0 974.0 L 169.0 956.0 L 1693.0 956.0 L 1693.0 974.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 423.0 974.0 L 423.0 956.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 677.0 974.0 L 677.0 956.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 931.0 974.0 L 931.0 956.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1185.0 974.0 L 1185.0 956.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1439.0 974.0 L 1439.0 956.0" fill="none" stroke="#059669" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 930.0 956.0 L 930.0 940.0" fill="none" stroke="#059669" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tri-green)"/>
+<rect x="28.0" y="1082.0" width="1804.0" height="136.0" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="28.0" y="1082.0" width="191.4" height="24.0" rx="4" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<text x="123.7" y="1098.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#ffffff">utility 层 (5 通用工具类)</text>
+<rect x="58.0" y="1118.0" width="332.0" height="89.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="58.0" y="1118.0" width="332.0" height="38.0" rx="5" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<rect x="58.0" y="1148.0" width="332.0" height="8" fill="#d97706"/>
+<text x="224.0" y="1132.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«generic wrapper»</text>
+<text x="224.0" y="1148.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">Result&lt;T&gt;</text>
+<line x1="58.0" y1="1168.0" x2="390.0" y2="1168.0" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+<text x="67.0" y="1182.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">success, code, message, value</text>
+<text x="67.0" y="1196.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ ok() / fail() / error()</text>
+<rect x="420.0" y="1118.0" width="312.0" height="89.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="420.0" y="1118.0" width="312.0" height="38.0" rx="5" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<rect x="420.0" y="1148.0" width="312.0" height="8" fill="#d97706"/>
+<text x="576.0" y="1132.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«generic pagination»</text>
+<text x="576.0" y="1148.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">PageResult&lt;T&gt;</text>
+<line x1="420.0" y1="1168.0" x2="732.0" y2="1168.0" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+<text x="429.0" y="1182.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">list:List&lt;T&gt;, total</text>
+<text x="429.0" y="1196.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">pageNum, pageSize</text>
+<rect x="762.0" y="1118.0" width="322.0" height="89.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="762.0" y="1118.0" width="322.0" height="38.0" rx="5" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<rect x="762.0" y="1148.0" width="322.0" height="8" fill="#d97706"/>
+<text x="923.0" y="1132.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«JDBC utility»</text>
+<text x="923.0" y="1148.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">DBUtil</text>
+<line x1="762.0" y1="1168.0" x2="1084.0" y2="1168.0" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+<text x="771.0" y="1182.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ getConnection()</text>
+<text x="771.0" y="1196.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ initDatabaseIfNeeded()</text>
+<rect x="1114.0" y="1118.0" width="322.0" height="89.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1114.0" y="1118.0" width="322.0" height="38.0" rx="5" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<rect x="1114.0" y="1148.0" width="322.0" height="8" fill="#d97706"/>
+<text x="1275.0" y="1132.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«properties I/O»</text>
+<text x="1275.0" y="1148.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">ConfigUtil</text>
+<line x1="1114.0" y1="1168.0" x2="1436.0" y2="1168.0" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1123.0" y="1182.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ loadAppConfig()</text>
+<text x="1123.0" y="1196.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ saveAppConfig(map)</text>
+<rect x="1466.0" y="1118.0" width="322.0" height="89.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#shadow-sm)"/>
+<rect x="1466.0" y="1118.0" width="322.0" height="38.0" rx="5" fill="#d97706" stroke="#d97706" stroke-width="1.0"/>
+<rect x="1466.0" y="1148.0" width="322.0" height="8" fill="#d97706"/>
+<text x="1627.0" y="1132.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.1" font-weight="400" fill="#dbeafe" font-style="italic">«Gson wrapper»</text>
+<text x="1627.0" y="1148.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.9" font-weight="700" fill="#ffffff">JsonUtil</text>
+<line x1="1466.0" y1="1168.0" x2="1788.0" y2="1168.0" stroke="#d97706" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1475.0" y="1182.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ readBody() / writeJson()</text>
+<text x="1475.0" y="1196.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#334155">+ toInt() / toIntList()</text>
+<text x="930.0" y="1242.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11" font-weight="400" fill="#64748b">图例：──▷ 继承 (extends)   ┄┄▷ 实现 (implements)   ┄┄→ 分层依赖 (use / call)   ·   泛型抽象显著消除了 7 个具体 DAO 的 JDBC 样板代码</text>
+</svg>

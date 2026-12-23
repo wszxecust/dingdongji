@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820">
+<defs><linearGradient id="hdr-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#2563eb"/></linearGradient><filter id="shadow-sm" x="-8%" y="-8%" width="118%" height="122%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0f172a" flood-opacity="0.09"/></filter><filter id="shadow-md" x="-8%" y="-8%" width="120%" height="124%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.12"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#334155"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1e3a8a"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#2563eb"/></marker><marker id="arrow-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0284c7"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#059669"/></marker><marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#d97706"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#dc2626"/></marker><marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#6d28d9"/></marker><marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#64748b"/></marker><marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#d97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="open-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="tri-navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.4"/></marker><marker id="tri-blue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/></marker><marker id="tri-slate" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#334155" stroke-width="1.4"/></marker><marker id="tri-green" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#059669" stroke-width="1.4"/></marker><marker id="tri-purple" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#6d28d9" stroke-width="1.4"/></marker><marker id="d-open-navy" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.3"/></marker><marker id="d-fill-navy" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.2"/></marker><marker id="d-open-blue" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto-start-reverse"><path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/></marker></defs>
+<rect x="0" y="0" width="1500" height="820" fill="#ffffff"/>
+<rect x="8" y="8" width="1484" height="804" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="8" y="8" width="1484" height="64" rx="10" fill="url(#hdr-grad)"/>
+<rect x="8" y="52" width="1484" height="20" fill="url(#hdr-grad)"/>
+<text x="28" y="37" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#ffffff">实验四：DeepSeek 智能助手问答顺序图</text>
+<text x="28" y="59" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.5" fill="#dbeafe">展示问题经 AiAssistantServlet → DeepSeekService → ConfigUtil 读取配置，在在线 API (deepseek-api) 与本地知识库 (local-fallback) 间的 alt 切换</text>
+<rect x="1304.4" y="25" width="167.6" height="28" rx="14" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+<text x="1388.2" y="43.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">UML 2.0 · Sequence</text>
+<circle cx="76.0" cy="100.0" r="11" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+<path d="M 76.0 111.0 L 76.0 136.0 M 60.0 120.0 L 92.0 120.0 M 76.0 136.0 L 63.0 154.0 M 76.0 136.0 L 89.0 154.0" stroke="#1e3a8a" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+<text x="76.0" y="172.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#0f172a">用户</text>
+<text x="76.0" y="187.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10" font-weight="400" fill="#64748b">Actor</text>
+<line x1="76.0" y1="193.0" x2="76.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="186.0" y="98.0" width="128.0" height="48.0" rx="6" fill="#2563eb" stroke="#2563eb" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="250.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">index.html</text>
+<text x="250.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">AI 问答抽屉</text>
+<line x1="250.0" y1="146.0" x2="250.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="375.0" y="98.0" width="138.0" height="48.0" rx="6" fill="#0284c7" stroke="#0284c7" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="444.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">AuthSessionFilter</text>
+<text x="444.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">Filter (/api/*)</text>
+<line x1="444.0" y1="146.0" x2="444.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="570.0" y="98.0" width="132.0" height="48.0" rx="6" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="636.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">AiAssistant</text>
+<text x="636.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">Servlet (/api/ai)</text>
+<line x1="636.0" y1="146.0" x2="636.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="767.0" y="98.0" width="138.0" height="48.0" rx="6" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="836.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">DeepSeekService</text>
+<text x="836.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">问答与降级编排</text>
+<line x1="836.0" y1="146.0" x2="836.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="967.0" y="98.0" width="126.0" height="48.0" rx="6" fill="#0d9488" stroke="#0d9488" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="1030.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">ConfigUtil</text>
+<text x="1030.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">app.properties</text>
+<line x1="1030.0" y1="146.0" x2="1030.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="1157.0" y="98.0" width="130.0" height="48.0" rx="6" fill="#d97706" stroke="#d97706" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="1222.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">DeepSeek API</text>
+<text x="1222.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">HTTPS 云端 LLM</text>
+<line x1="1222.0" y1="146.0" x2="1222.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="1331.0" y="98.0" width="130.0" height="48.0" rx="6" fill="#059669" stroke="#059669" stroke-width="1.4" filter="url(#shadow-sm)"/>
+<text x="1396.0" y="118.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">LocalFallback</text>
+<text x="1396.0" y="135.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#dbeafe">内置知识库方法</text>
+<line x1="1396.0" y1="146.0" x2="1396.0" y2="766.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,5"/>
+<rect x="244.0" y="208.0" width="12.0" height="520.0" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="438.0" y="236.0" width="12.0" height="38.0" rx="2" fill="#dbeafe" stroke="#0284c7" stroke-width="1.3"/>
+<rect x="630.0" y="266.0" width="12.0" height="440.0" rx="2" fill="#dbeafe" stroke="#6d28d9" stroke-width="1.3"/>
+<rect x="830.0" y="300.0" width="12.0" height="390.0" rx="2" fill="#dbeafe" stroke="#6d28d9" stroke-width="1.3"/>
+<rect x="1024.0" y="328.0" width="12.0" height="44.0" rx="2" fill="#dbeafe" stroke="#0d9488" stroke-width="1.3"/>
+<line x1="82.0" y1="212.0" x2="244.0" y2="212.0" stroke="#1e3a8a" stroke-width="1.5" marker-end="url(#arrow-navy)"/>
+<rect x="92.9" y="194.4" width="140.1" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="163.0" y="205.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#1e3a8a">1. 输入问题并点击发送</text>
+<line x1="256.0" y1="240.0" x2="438.0" y2="240.0" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="237.5" y="222.4" width="219.0" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="347.0" y="233.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#2563eb">2. POST /api/ai/ask {question}</text>
+<line x1="450.0" y1="270.0" x2="630.0" y2="270.0" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arrow-sky)"/>
+<rect x="431.6" y="252.4" width="216.7" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="540.0" y="263.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#0284c7">3. 验证 Session 通过 → 转发请求</text>
+<line x1="642.0" y1="304.0" x2="830.0" y2="304.0" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+<rect x="675.3" y="286.4" width="121.5" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="736.0" y="297.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#6d28d9">4. ask(question)</text>
+<line x1="842.0" y1="334.0" x2="1024.0" y2="334.0" stroke="#0d9488" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="804.4" y="316.4" width="257.2" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="933.0" y="327.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#0d9488">5. loadAppConfig() 读取 apiKey/model</text>
+<line x1="1024.0" y1="366.0" x2="842.0" y2="366.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-muted)"/>
+<rect x="806.1" y="348.4" width="253.8" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="933.0" y="359.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#64748b">6. Properties (author / deepseek.*)</text>
+<rect x="32.0" y="404.0" width="1436.0" height="338.0" rx="5" fill="#fffbeb" fill-opacity="0.28" stroke="#d97706" stroke-width="1.5"/>
+<polygon points="32.0,404.0 76.0,404.0 76.0,419.0 68.0,426.0 32.0,426.0" fill="#d97706" stroke="#d97706" stroke-width="1"/>
+<text x="52.0" y="419.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">alt</text>
+<rect x="84.0" y="407.0" width="332.3" height="18.0" rx="3" fill="#ffffff" stroke="#d97706" stroke-width="0.9"/>
+<text x="90.0" y="419.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.2" font-weight="600" fill="#0f172a">[已配置 deepseek.apiKey 且在线调用 HTTP 200 成功]</text>
+<line x1="32.0" y1="570.0" x2="1468.0" y2="570.0" stroke="#d97706" stroke-width="1.3" stroke-dasharray="6,4"/>
+<rect x="44.0" y="574.0" width="239.3" height="18.0" rx="3" fill="#ffffff" stroke="#d97706" stroke-width="0.9"/>
+<text x="50.0" y="586.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="600" fill="#0f172a">[未配置 apiKey 或在线超时 / 异常失败]</text>
+<rect x="1216.0" y="448.0" width="12.0" height="54.0" rx="2" fill="#dbeafe" stroke="#d97706" stroke-width="1.3"/>
+<line x1="842.0" y1="454.0" x2="1216.0" y2="454.0" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+<rect x="867.3" y="436.4" width="323.5" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1029.0" y="447.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#d97706">7a. HTTPS POST /chat/completions (Bearer Key)</text>
+<line x1="1216.0" y1="492.0" x2="842.0" y2="492.0" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-amber)"/>
+<rect x="888.2" y="474.4" width="281.7" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1029.0" y="485.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#d97706">8a. 200 JSON choices[0].message.content</text>
+<line x1="830.0" y1="524.0" x2="642.0" y2="524.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-green)"/>
+<rect x="577.7" y="506.4" width="316.5" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="736.0" y="517.9" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#059669">9a. Map {mode:&quot;deepseek-api&quot;, answer, model}</text>
+<line x1="630.0" y1="546.0" x2="256.0" y2="546.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-green)"/>
+<rect x="347.6" y="528.5" width="190.9" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="443.0" y="540.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#059669">10a. HTTP 200 JSON 在线回答</text>
+<line x1="244.0" y1="562.0" x2="82.0" y2="562.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-green)"/>
+<rect x="44.2" y="546.5" width="237.6" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="163.0" y="558.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#059669">11a. 展示回答并标示「deepseek-api」</text>
+<rect x="1390.0" y="612.0" width="12.0" height="38.0" rx="2" fill="#dbeafe" stroke="#059669" stroke-width="1.3"/>
+<line x1="842.0" y1="618.0" x2="1390.0" y2="618.0" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+<rect x="964.7" y="600.5" width="302.6" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1116.0" y="612.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#059669">7b. buildLocalFallback(q, author, teacher)</text>
+<line x1="1390.0" y1="648.0" x2="842.0" y2="648.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-green)"/>
+<rect x="1003.4" y="630.5" width="225.3" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="1116.0" y="642.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#059669">8b. 返回课程/RBAC/作者本地知识回答</text>
+<line x1="830.0" y1="676.0" x2="642.0" y2="676.0" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-amber)"/>
+<rect x="595.2" y="658.5" width="281.7" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="736.0" y="670.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#d97706">9b. Map {mode:&quot;local-fallback&quot;, answer}</text>
+<line x1="630.0" y1="704.0" x2="256.0" y2="704.0" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-amber)"/>
+<rect x="317.2" y="686.5" width="251.6" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="443.0" y="698.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#d97706">10b. HTTP 200 JSON 降级回答（零报错）</text>
+<line x1="244.0" y1="728.0" x2="82.0" y2="728.0" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#open-amber)"/>
+<rect x="37.2" y="710.5" width="251.6" height="15.1" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="163.0" y="722.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="600" fill="#d97706">11b. 展示回答并标示「local-fallback」</text>
+<text x="750.0" y="790.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.8" font-weight="400" fill="#64748b">高可用设计：同时支持在右上角「作者与 DeepSeek 配置」弹窗热更新 config/app.properties，无需重启内嵌 Tomcat。</text>
+</svg>
